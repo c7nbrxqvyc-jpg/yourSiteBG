@@ -258,15 +258,18 @@ YourSite
 <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1">Да изградим вашия сайт</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B7BED3">Разкажете ми накратко за бизнеса си и от какво имате нужда. Ще ви отговоря с идеи и безплатна оферта.</p>
 <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 8px; font-size: 17px">
-<a href="mailto:valentinpro2323@icloud.com" style="display: flex; align-items: center; gap: 12px; color: #F4F6FB; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>[ВАШИЯТ ИМЕЙЛ]</a>
+<a href="mailto:you@example.com" style="display: flex; align-items: center; gap: 12px; color: #F4F6FB; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>[ВАШИЯТ ИМЕЙЛ]</a>
 <a href="#contact" style="display: flex; align-items: center; gap: 12px; color: #F4F6FB; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C6F432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"></path></svg>Можете да ме намерите и във Fiverr</a>
 </div>
 </div>
-<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="flex: 1 1 460px; min-width: 0; background: #121A30; border: 1px solid #232C48; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<input type="hidden" name="form-name" value="contact"><p style="display:none"><label>Не попълвайте: <input name="bot-field"></label></p>
+<form action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 460px; min-width: 0; background: #121A30; border: 1px solid #232C48; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<input type="hidden" name="access_key" value="3ea95c43-1a91-4443-9a28-61c7c86305c0">
+<input type="hidden" name="subject" value="Ново запитване от YourSite">
+<input type="hidden" name="from_name" value="YourSite">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500">Вашето име<input type="text" name="name" required placeholder="Иван Петров" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4568; background: #0B1020; color: #F4F6FB; font: inherit; font-weight: 400"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500">Имейл<input type="email" name="email" required placeholder="Въведете имейла си!" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4568; background: #0B1020; color: #F4F6FB; font: inherit; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500">Имейл<input type="email" name="email" required placeholder="ivan@firma.bg" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4568; background: #0B1020; color: #F4F6FB; font: inherit; font-weight: 400"></label>
 </div>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500">Име на фирмата<input type="text" name="business" placeholder="Вашата фирма" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4568; background: #0B1020; color: #F4F6FB; font: inherit; font-weight: 400"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500">От какво имате нужда?<select name="service" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4568; background: #0B1020; color: #F4F6FB; font: inherit; font-weight: 400"><option>Фирмен сайт</option><option>Landing страница</option><option>Онлайн магазин</option><option>Обновяване на сайт</option><option>Друго</option></select></label>
@@ -286,3 +289,4 @@ YourSite
 </div>
 </body>
 </html>
+
